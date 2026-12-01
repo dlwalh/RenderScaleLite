@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "renderscalelite",
+  "version": "${version}",
+  "name": "RenderScaleLite",
+  "description": "Giam do phan giai render de tang FPS (render scale + adaptive).",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.renderscalelite.RenderScaleLite"]
+  },
+  "mixins": [
+    {
+      "config": "renderscalelite.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
